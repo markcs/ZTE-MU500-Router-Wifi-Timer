@@ -1,0 +1,6 @@
+{
+  "name": "Router Wi-Fi Timer",
+  "description": "Schedule automatic Wi-Fi shutdown on local ZTE MU500-series mobile routers with Doze-safe exact alarms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

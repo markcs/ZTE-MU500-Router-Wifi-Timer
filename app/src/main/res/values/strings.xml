@@ -1,0 +1,110 @@
+<resources>
+    <string name="app_name">Router Wi-Fi Timer</string>
+    <string name="app_subtitle">ZTE MU500-series Local Controller</string>
+
+    <!-- Permissions -->
+    <string name="perm_section_title">Action Needed</string>
+    <string name="perm_exact_alarm_title">Exact Alarm Access</string>
+    <string name="perm_exact_alarm_desc">Required so Wi-Fi turns off on time even during Doze mode.</string>
+    <string name="perm_exact_alarm_action">Allow</string>
+    <string name="perm_local_network_title">Local Network Access</string>
+    <string name="perm_local_network_desc">Required on Android 17+ to reach your local router (192.168.0.1).</string>
+    <string name="perm_local_network_action">Grant</string>
+    <string name="perm_notifications_title">Notifications</string>
+    <string name="perm_notifications_desc">Shows timer confirmation and Wi-Fi shutdown result or errors.</string>
+    <string name="perm_notifications_action">Enable</string>
+
+    <!-- Active Timer -->
+    <string name="active_timer_title">Scheduled Wi-Fi Off</string>
+    <string name="active_timer_armed">ARMED</string>
+    <string name="active_timer_standby">STANDBY</string>
+    <string name="active_timer_no_schedule">No shutdown timer scheduled</string>
+    <string name="active_timer_cancel">Cancel Timer</string>
+    <string name="active_timer_trigger_at">Triggers at %1$s</string>
+    <string name="active_timer_doze_badge">Doze-safe exact alarm</string>
+
+    <!-- Schedule Card -->
+    <string name="schedule_section_title">Schedule Wi-Fi Off</string>
+    <string name="tab_exact_time">Exact Time</string>
+    <string name="tab_in_minutes">In X Minutes</string>
+    <string name="label_hours_optional">Hours (optional)</string>
+    <string name="label_minutes">Minutes</string>
+    <string name="action_schedule_exact">Schedule for %1$s</string>
+    <string name="action_schedule_countdown">Start %1$s Timer</string>
+    <string name="preview_today">Today at %1$s (%2$s)</string>
+    <string name="preview_tomorrow">Time passed today — schedules for Tomorrow at %1$s (%2$s)</string>
+    <string name="preview_countdown_target">Wi-Fi turns off at %1$s</string>
+    <string name="error_invalid_duration">Enter at least 1 minute to schedule a countdown.</string>
+    <string name="error_password_required">Enter your router admin password below before scheduling.</string>
+
+    <!-- Router Settings -->
+    <string name="router_settings_title">Router Settings</string>
+    <string name="router_settings_saved_local">Keystore-encrypted SHA-256 hash</string>
+    <string name="label_router_url">Router Base URL</string>
+    <string name="placeholder_router_url">http://192.168.0.1</string>
+    <string name="label_admin_password">Admin Password</string>
+    <string name="placeholder_admin_password">Enter password (never stored in plaintext)</string>
+    <string name="placeholder_admin_password_saved">Saved securely — enter to replace</string>
+    <string name="password_hash_saved_badge">SHA-256 hash encrypted in Android Keystore</string>
+    <string name="password_hash_missing_badge">No password hash saved yet</string>
+    <string name="action_save_settings">Save</string>
+    <string name="action_clear_password">Clear</string>
+    <string name="cd_toggle_password_visibility">Toggle password visibility</string>
+    <string name="action_test_login">Test Login</string>
+    <string name="action_testing_login">Testing…</string>
+    <string name="action_turn_off_now">Turn Wi-Fi Off Now</string>
+    <string name="action_turning_off">Sending…</string>
+    <string name="cd_wifi_status">Wi-Fi connection indicator</string>
+    <string name="wifi_connected_badge">Wi-Fi Active</string>
+    <string name="wifi_disconnected_badge">Not on Wi-Fi</string>
+
+    <!-- Confirm Turn Off Now Dialog -->
+    <string name="dialog_turn_off_title">Turn Router Wi-Fi Off Now?</string>
+    <string name="dialog_turn_off_body">This will log into %1$s and disable its Wi-Fi module immediately. Your phone will disconnect from the router Wi-Fi.</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_confirm_turn_off">Turn Off Now</string>
+
+    <!-- Keep Wi-Fi Off Guard -->
+    <string name="keep_off_title">Keep Wi-Fi off after expiry</string>
+    <string name="keep_off_subtitle">Re-checks router and disables Wi-Fi immediately if turned back on</string>
+    <string name="keep_off_mode_duration">For Duration</string>
+    <string name="keep_off_mode_until_time">Until Set Time</string>
+    <string name="keep_off_until_label">Keep off until</string>
+    <string name="keep_off_pick_time">Change</string>
+    <string name="keep_off_preview_plan">Guard stays active until %1$s (checks every 2 min)</string>
+    <string name="keep_off_armed_badge">Keep-Off Guard armed until %1$s</string>
+    <string name="active_guard_title">Keep-Off Guard Active</string>
+    <string name="active_guard_badge">GUARDING</string>
+    <string name="active_guard_monitoring_until">Monitoring until %1$s</string>
+    <string name="active_guard_check_now">Check Now</string>
+    <string name="active_guard_checking">Checking…</string>
+    <string name="active_guard_stop">Stop Guard</string>
+    <string name="dialog_pick_guard_time_title">Keep Wi-Fi Off Until</string>
+    <string name="dialog_confirm">Set Time</string>
+
+    <!-- Last Event -->
+    <string name="last_event_title">Latest Activity</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_status_name">Timer Status</string>
+    <string name="notif_channel_status_desc">Active Wi-Fi shutdown timer and execution status</string>
+    <string name="notif_channel_result_name">Wi-Fi Shutdown Results</string>
+    <string name="notif_channel_result_desc">Success or error reports when scheduled Wi-Fi shutdown runs</string>
+    <string name="notif_scheduled_title">Router Wi-Fi Timer Armed</string>
+    <string name="notif_scheduled_body">Wi-Fi on %1$s will turn off at %2$s.</string>
+    <string name="notif_scheduled_with_guard_body">Wi-Fi on %1$s turns off at %2$s and stays guarded off until %3$s.</string>
+    <string name="notif_executing_title">Turning Off Router Wi-Fi…</string>
+    <string name="notif_executing_body">Authenticating with %1$s over local Wi-Fi.</string>
+    <string name="notif_guard_checking_title">Checking Router Wi-Fi…</string>
+    <string name="notif_guard_checking_body">Verifying Wi-Fi remains off on %1$s.</string>
+    <string name="notif_guard_active_title">Wi-Fi Keep-Off Guard Active</string>
+    <string name="notif_guard_active_body">Monitoring %1$s to keep Wi-Fi off until %2$s.</string>
+    <string name="notif_guard_active_with_count_body">Monitoring %1$s until %2$s (re-disabled %3$d time(s)).</string>
+    <string name="notif_guard_enforced_title">Router Wi-Fi Re-Disabled</string>
+    <string name="notif_guard_failed_title">Guard Could Not Disable Wi-Fi</string>
+    <string name="notif_guard_completed_title">Keep-Off Window Ended</string>
+    <string name="notif_result_success_title">Router Wi-Fi Turned Off</string>
+    <string name="notif_result_error_title">Wi-Fi Shutdown Failed</string>
+    <string name="notif_missed_title">Missed Scheduled Wi-Fi Timer</string>
+    <string name="notif_missed_body">The timer scheduled for %1$s passed while the device was powered off.</string>
+</resources>
